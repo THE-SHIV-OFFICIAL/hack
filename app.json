@@ -1,0 +1,45 @@
+{
+    "name": "shiv Hack Bot",
+    "description": "A bot CAN DO ANYTHING Deployable on heroku made by THE SHIV",
+    "logo": "https://files.catbox.moe/t7yvh3.png",
+    "keywords": [
+        "TELETHON",
+        "shiv op",
+        "Telegram Bot",
+        "piro bolte",
+        "Sukoon_s"
+    ],
+    "website": "",
+    "success_url": "https://telegram.dog/sukoon_s",
+    "env": {
+        "BOT_TOKEN": {
+            "description": "You Telegram Bot Token from @BotFather",
+            "value": ""
+        },
+        "API_HASH": {
+            "description": "Your API Hash from my.telegram.org",
+            "value": "48c730ca04d123dc99ec20ccd5494892"
+        },
+        "SUDOERS": {
+            "description": "PEOPLE WHO YOU WANT TO ADD ACCESS TO YOUR BOT",
+            "value": "8418584090"
+        },
+        "API_ID": {
+            "description": "Your API ID from my.telegram.org",
+            "value": "39299985"
+        },
+         "MONGO_URL": {
+            "description": "MONGO DB URL ",
+            "value": "mongodb+srv://shivbots:shivashish@cluster0.kdzu3eg.mongodb.net/?appName=Cluster0"
+         },
+          "LOG_GROUP_ID": {
+            "description": "CHANNEL ID WHERE YOUR BOT WILL SEND UPDATES ",
+            "value": "-1003255930328"
+          },
+      
+          "MUST_JOIN": {
+            "description": "FORCE SUBSCRIBE BOT EX - sukoon_s",
+            "value": "betabot_hub betabot_support"
+        }
+    }
+}
